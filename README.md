@@ -7,5 +7,9 @@ sem deixa mudar depois. o models.cs tambem tem alguns métodos básicos do progr
 tem as restrições do banco de dados além de estar prenchido com contas,clientes e dados para testar,essa é a pasta que se comunica com o banco de dados.
 os controllers tem os métodos post,patch,delete e get as restrições do método e o seu endereço de rota e por fim a pasta Dtos tem o Dtos do programa.
 
+ATENÇÃO
+os merges dos pulls requests acabaram ficando um pouco bugado,como eu fiz pelo site acabei upando via zip pra não upar arquivo por arquivo,mas o win11 ele muda o nome
+do arquivo e adiciona +1,então eu acabei não substituindo os arquivos mas adicionando eles e tive que deletar o bloat. os ultimos pulls requests foram certos
+
 
 
